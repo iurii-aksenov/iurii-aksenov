@@ -1,41 +1,36 @@
-Hi ! <a href="https://github.com/iurii-aksenov" target="_blank" rel="noreferrer"><img src="https://em-content.zobj.net/source/noto-emoji-animations/344/raising-hands_1f64c.gif" width="50" height="50" /></a> My name is Yurii Aksenov
-===================================================================================================================================
-CTO at Emex Group
+# Iurii Aksenov
 
+Hands-on CTO in Dubai. I like building a product from zero and then making it scale. I design systems and write code every day together with AI agents.
 
-### My areas of expertise include::
-#### Technical Skills:
-- .NET/C# programming;
-- SQL, PostgreSQL, MS SQL database management;
-- NoSQL, MongoDB database management;
-- Redis;
-- Apache Kafka and RabbitMq;
-- ASP.Core, EFCore;
-- Microservices;
-- Efficiency optimization;
-- Software architecture;
-- System architecture;
-- Database architecture;
-- Flutter and Dart;
-- Javascript;
-- Python.
+## Now
 
-#### Soft skills
-- Leadership and team building;
-- Recruiting, onboarding;
-- Hiring and termination processes;
-- Agile and Scrum methodologies;
-- Organizational skills and promoting organization in others;
-- Strategic planning and goal setting;
-- Mentorship and guidance;
-- Product and project management.
+CTO of an angel-backed startup studio with six consumer mobile apps: Eatr, Yogi, EyeWell, DeenMind, Mindo and SleepCore.
 
-### Feel free to connect with me here or on LinkedIn! :)
+- Over the last year I wrote about half of the studio's code myself with AI agents: the shared platform (100+ packages for payments, subscriptions, auth and observability), the backend template, CI/CD and MCP tooling.
+- A new app goes from the first line of code to the App Store in about a week.
+- I hired the whole team myself, 17 people across mobile, backend and QA.
 
-*   🌍  I'm based in UAE, but my working time zone is CET.
-*   ✉️  You can contact me at
-    * <a href="https://www.linkedin.com/in/iurii-aksenov/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="16" height="16" /></a> [https://www.linkedin.com/in/iurii-aksenov/](https://www.linkedin.com/in/iurii-aksenov/)
-    * <a href="https://github.com/iurii-aksenov"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="16" height="16" /></a> [https://github.com/iurii-aksenov](https://github.com/iurii-aksenov)
-    * <a href="mailto:iurii.axenov@gmail.com">📫</a> [iurii.axenov@gmail.com](mailto:iurii.axenov@gmail.com)
-*   🤝  I'm passionate about developing new projects and startups and eager to continue growing professionally alongside an ambitious team
-*   <a href="https://drive.google.com/file/d/1K5W_NDGA5GrjgQ-ItD5n0xbjdyqNincr/view?usp=drive_link">👨‍💻</a> My [CV Iurii Aksenov](https://drive.google.com/file/d/1K5W_NDGA5GrjgQ-ItD5n0xbjdyqNincr/view?usp=drive_link)
+## Before
+
+- **CTO, Emex Group.** Auto parts marketplace with about 700 employees. Ran 5 IT departments and 70+ people, kept critical services at 99.97% SLI.
+- **B2Broker.** Built a brokerage platform from scratch in 9 months that grew to 100K+ RPS.
+- **Ozon Tech.** My claims feature grew collected penalties 18x.
+
+## How I work
+
+[how-i-work.md](how-i-work.md) collects the rules I give my teams and my AI agents, and how a small team ships a new app in about a week.
+
+## Projects
+
+- [SANDTOCITY](https://sandtocity.ae): a free satellite atlas of all seven emirates of the UAE, built with Arina Borovik for the 55th National Day. Gulf News and Devo Dubai wrote about it.
+- [second-brain](https://github.com/iurii-aksenov/second-brain): the template of my personal knowledge base that AI agents keep up to date. I use it every day.
+
+## Stack
+
+TypeScript, NestJS, Next.js, React Native, PostgreSQL, Temporal, Kubernetes, Terraform, Cloudflare Workers. Earlier: C#/.NET, Kafka, Redis, Elasticsearch.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/iurii-aksenov/)
+- [Telegram](https://t.me/iurii_aksenov)
+- [CV (PDF)](https://drive.google.com/file/d/1NM4zOFBMlD1fZyAPQwM2t4lud_e_cwNk/view)
